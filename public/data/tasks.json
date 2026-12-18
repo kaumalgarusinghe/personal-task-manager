@@ -1,0 +1,110 @@
+[
+  {
+    "id": "tsk-101",
+    "title": "Complete React Router Setup",
+    "category": "Study",
+    "priority": "High",
+    "status": "Completed",
+    "dueDate": "2026-12-20",
+    "notes": "Configure HashRouter with Home, Tasks, TaskDetail, and NotFound routes."
+  },
+  {
+    "id": "tsk-102",
+    "title": "Design Zustand Task Store",
+    "category": "Study",
+    "priority": "High",
+    "status": "In Progress",
+    "dueDate": "2026-12-21",
+    "notes": "Separate global task/auth state from local modal and form states."
+  },
+  {
+    "id": "tsk-103",
+    "title": "Renew University Library Books",
+    "category": "Personal",
+    "priority": "Low",
+    "status": "Todo",
+    "dueDate": "2026-12-22",
+    "notes": "Check due dates on client-side architecture reference books."
+  },
+  {
+    "id": "tsk-104",
+    "title": "Morning 5km Run",
+    "category": "Health",
+    "priority": "Medium",
+    "status": "Completed",
+    "dueDate": "2026-12-18",
+    "notes": "Keep a steady pace and log hydration afterward."
+  },
+  {
+    "id": "tsk-105",
+    "title": "Prepare Client Mockup Presentation",
+    "category": "Work",
+    "priority": "High",
+    "status": "In Progress",
+    "dueDate": "2026-12-23",
+    "notes": "Export A4 print layout proof and mobile screen previews."
+  },
+  {
+    "id": "tsk-106",
+    "title": "Write Vitest Component Tests",
+    "category": "Study",
+    "priority": "High",
+    "status": "Todo",
+    "dueDate": "2026-12-26",
+    "notes": "Add at least 6 tests covering CRUD, form validation, and protected routes."
+  },
+  {
+    "id": "tsk-107",
+    "title": "Weekly Grocery & Meal Prep",
+    "category": "Personal",
+    "priority": "Medium",
+    "status": "Todo",
+    "dueDate": "2026-12-21",
+    "notes": "Buy oats, chicken, vegetables, and coffee beans."
+  },
+  {
+    "id": "tsk-108",
+    "title": "Check Motorcycle Chain & Oil Level",
+    "category": "Personal",
+    "priority": "Medium",
+    "status": "Completed",
+    "dueDate": "2026-12-19",
+    "notes": "Inspect chain slack and engine oil sight glass before weekend ride."
+  },
+  {
+    "id": "tsk-109",
+    "title": "Run Chrome Lighthouse Accessibility Audit",
+    "category": "Study",
+    "priority": "High",
+    "status": "Todo",
+    "dueDate": "2026-12-28",
+    "notes": "Verify score is 90+ on Mobile preset for Home and Task List pages."
+  },
+  {
+    "id": "tsk-110",
+    "title": "Update Freelance Portfolio Case Study",
+    "category": "Work",
+    "priority": "Low",
+    "status": "Todo",
+    "dueDate": "2026-12-30",
+    "notes": "Upload latest social media campaign layouts and typography guide."
+  },
+  {
+    "id": "tsk-111",
+    "title": "Evening Mobility & Stretching",
+    "category": "Health",
+    "priority": "Low",
+    "status": "In Progress",
+    "dueDate": "2026-12-20",
+    "notes": "20-minute lower back and shoulder mobility routine."
+  },
+  {
+    "id": "tsk-112",
+    "title": "Compile Coursework Evidence PDF",
+    "category": "Study",
+    "priority": "High",
+    "status": "Todo",
+    "dueDate": "2026-12-30",
+    "notes": "Include all 14 sections, captioned screenshots, and 250-400 word reflection."
+  }
+]
